@@ -1,0 +1,235 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #5ce1e6 0%, #2b4c91 45%, #151a3d 100%);
+    color: #f4f7ff;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.page-shell {
+    padding: 30px 24px 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page-header {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 28px;
+    padding: 28px 32px;
+    margin-bottom: 28px;
+    backdrop-filter: blur(12px);
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.78rem;
+    color: #a3cfff;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 2.4vw, 3rem);
+    letter-spacing: -0.03em;
+}
+
+.subtitle {
+    margin: 14px 0 0;
+    max-width: 720px;
+    line-height: 1.7;
+    color: #dfe9ff;
+}
+
+.container {
+    display: grid;
+    gap: 24px;
+}
+
+.panel {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.14);
+    border-radius: 24px;
+    padding: 26px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18);
+}
+
+.panel-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.panel-title h2 {
+    margin: 0;
+    font-size: 1.45rem;
+}
+
+.panel-title span {
+    color: #b2c9ff;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+label {
+    display: grid;
+    gap: 10px;
+    font-weight: 600;
+    color: #e8f5ff;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.12);
+    color: #f3f8ff;
+    outline: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #65e6ff;
+    background: rgba(255,255,255,0.18);
+}
+
+.form-actions {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+button {
+    border: none;
+    border-radius: 999px;
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #76f7d8, #2f7aff);
+    color: #08142f;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+}
+
+.table-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.table-header h2 {
+    margin: 0;
+    font-size: 1.35rem;
+}
+
+.table-header p {
+    margin: 6px 0 0;
+    color: #c7d8ff;
+}
+
+.search-box {
+    min-width: 260px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.1);
+    color: #f7fbff;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    background: linear-gradient(135deg, #3e5acf, #4dd8ff);
+    color: #08142f;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    padding: 16px 18px;
+    text-align: left;
+}
+
+tbody tr {
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+    background: rgba(255,255,255,0.06);
+}
+
+tbody tr:hover {
+    background: rgba(255,255,255,0.14);
+    transform: translateX(2px);
+}
+
+td {
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    color: #eef4ff;
+}
+
+td:last-child {
+    text-align: center;
+}
+
+.action-button {
+    border: none;
+    border-radius: 999px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.action-button.delete {
+    background: rgba(255, 107, 107, 0.18);
+    color: #ffb4b4;
+}
+
+.action-button.delete:hover {
+    background: rgba(255, 107, 107, 0.28);
+}
+
+@media (max-width: 860px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions {
+        justify-content: stretch;
+    }
+}

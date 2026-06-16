@@ -1,0 +1,92 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="employee.css">
+</head>
+<body>
+
+    <div class="page-shell">
+        <div class="page-header">
+            <div>
+                <p class="eyebrow">Day 5 Project</p>
+                <h1>Employee Dashboard</h1>
+                <p class="subtitle">Add, search, and manage employee data with a fresh, colorful interface.</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <section class="panel form-panel">
+                <div class="panel-title">
+                    <h2>New Employee</h2>
+                    <span>Enter the employee details below.</span>
+                </div>
+                <div class="form-grid">
+                    <label>
+                        Name
+                        <input type="text" id="empName" placeholder="Employee Name">
+                    </label>
+                    <label>
+                        Age
+                        <input type="number" id="empAge" placeholder="Age">
+                    </label>
+                    <label>
+                        Department
+                        <select id="empDepartment">
+                            <option value="">Select Department</option>
+                            <option>HR</option>
+                            <option>IT</option>
+                            <option>Finance</option>
+                            <option>Marketing</option>
+                        </select>
+                    </label>
+                    <label>
+                        Salary
+                        <input type="number" id="empSalary" placeholder="Salary">
+                    </label>
+                    <div class="form-actions">
+                        <button type="button" onclick="addEmployee()">Add Employee</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel table-panel">
+                <div class="table-header">
+                    <div>
+                        <h2>Employee List</h2>
+                        <p>Search employees by name, department, age, or salary.</p>
+                    </div>
+                    <div class="search-box">
+                        <input
+                            type="text"
+                            id="search"
+                            placeholder="Search employees..."
+                            onkeyup="searchEmployee()"
+                        >
+                    </div>
+                </div>
+
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Age</th>
+                                <th>Department</th>
+                                <th>Salary</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="employeeTable"></tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="emp.js"></script>
+</body>
+</html>
